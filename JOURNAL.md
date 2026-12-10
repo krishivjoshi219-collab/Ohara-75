@@ -269,4 +269,5 @@ and this is my 3d model
 
 ![image](https://halflife.hackclub-assets.com/sessions/juuCZTVxWjBD33E1UrFKdMsSuU9pEnCH/3f2c1c02c08d54496dde525c438cce353cb2dc675cfdf6f2f48252ee9c1a5feb.png)
 and literally i was grounded while i DID THIS !!!! :fire: !!!!!!! since my exams are coming :sob: so ig this should be good enough for building it fully good 
+and also i cleaned my earlier journals a little bit since they had some mistakes ig
 Thanks !!!!!! :fire:
