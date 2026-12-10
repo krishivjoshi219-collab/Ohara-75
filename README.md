@@ -93,21 +93,22 @@ if you build the board as-is the e-paper boost supply will not work and the scre
 ## FILES IN THIS REPO !!!!!!!!!
 
 ```text
-Ohara-75.kicad_pcb        the PCB (with port labels on the silkscreen)
-Ohara-75.kicad_sch        the schematic
-Ohara-75.kicad_pro        KiCad project
-Ohara-75.step                   PCB + all onboard electronics 3D STEP model
-Ohara-75.pretty/                my custom footprints
-fp-lib-table                    footprint library table
-JOURNAL.md                      my Half Life devlog (the origin of this readme voice)
-BOM.csv                         bill of materials ($67.94 Hack Club grant + $0 self-funded parts)
-firmware/frimware.py            the simple ~100 line beginner firmware
-firmware/archive/               the full production firmware
+pcb/Ohara-75.kicad_pcb          the PCB (with port labels on the silkscreen)
+pcb/Ohara-75.kicad_sch          the schematic
+pcb/Ohara-75.kicad_pro          KiCad project
+pcb/Ohara-75.pretty/            my custom footprints
+pcb/fp-lib-table                footprint library table
+3d/Ohara-75.step                PCB + all onboard electronics 3D STEP model
 3d/Ohara-75-Base-Tray.stl       base tray with the USB-C U-hole (STL)
 3d/Ohara-75-Base-Tray.step      base tray with the USB-C U-hole (STEP)
 3d/Ohara-75-Lid.stl             front lid / bezel (STL)
 3d/Ohara-75-Lid.step            front lid / bezel (STEP)
 3d/Ohara-75-Assembly.step       full 3D assembly STEP (enclosure + PCB + electronics)
+gerbers/                        fabrication Gerber files + Ohara-75.zip
+JOURNAL.md                      my Half Life devlog (the origin of this readme voice)
+BOM.csv                         bill of materials ($67.94 Hack Club grant + $0 self-funded parts)
+firmware/frimware.py            the simple ~100 line beginner firmware
+firmware/archive/               the full production firmware
 images/                         renders used in this readme
 ```
 
