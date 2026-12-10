@@ -4,9 +4,9 @@
 
 > A e-ink-reader !!!!!!!!!!!!!!! with one piece features !!!!!!!!!! powered by esp32 and a e-paper screen for reading manga or novels with 0 eye strain
 
-![MicroPython](https://img.shields.io/badge/MicroPython-ESP32--S3-2B2727?style=for-the-badge&logo=micropython)
-![e-paper](https://img.shields.io/badge/e--paper-7.5%22-111111?style=for-the-badge)
-![PCB](https://img.shields.io/badge/PCB-98x98mm-0B6E4F?style=for-the-badge)
+![MicroPython](images/badge-micropython.png)
+![e-paper](images/badge-epaper.png)
+![PCB](images/badge-pcb.png)
 
 **hi this is my first readme for my 3rd pcb project !!!!!!!! pls dont judge my spelling i am 13 and i type too fast :sob:**
 **also this is the same voice as my JOURNAL.md because that is just how i write ok !!!!!!!**
@@ -35,8 +35,12 @@ i am planning to use this for my entire school years so it is not just SOME proj
 - 5-way navigation header (up/down/left/right/press)
 - power switch, reset button, boot button
 - silkscreen labels for every port: USB-C, microSD, EPD, BATT, NAV, plus every nav pin (UP/DOWN/LEFT/RIGHT/PRESS/GND), battery pins (VBAT/GND), and NEXT/PREV/PWR/BOOT/RESET
-- 3D printed base tray + lid (STLs are in `3d/`)
+- 3D printed base tray + lid (STLs, STEPs, and full electronics assembly STEP are in `3d/`, plus [Onshape CAD](https://cad.onshape.com/documents/ea0aa5899e68c988299c6c01/w/444ee3a1f6598db6ea51fffb/e/8477d663f29412e1f5501389))
 - U-shaped USB-C cable hole in the base tray !!!!!!!!!
+
+![Ohara-75 3D Assembly](images/assembly-3d.png)
+
+![Ohara-75 PCB Bottom](images/pcb-bottom.png)
 
 ---
 
@@ -92,16 +96,19 @@ if you build the board as-is the e-paper boost supply will not work and the scre
 Ohara-75.kicad_pcb        the PCB (with port labels on the silkscreen)
 Ohara-75.kicad_sch        the schematic
 Ohara-75.kicad_pro        KiCad project
-Ohara-75.step             PCB 3D model
-Ohara-75.pretty/          my custom footprints
-fp-lib-table              footprint library table
-JOURNAL.md                my Half Life devlog (the origin of this readme voice)
-BOM.csv                   bill of materials ($67.93 total, fits Hack Club grant budget)
-firmware/frimware.py      the simple ~100 line beginner firmware
-firmware/archive/         the full production firmware
-3d/Ohara-75-Base-Tray.stl base tray with the USB-C U-hole
-3d/Ohara-75-Lid.stl       front lid / bezel
-images/                   renders used in this readme
+Ohara-75.step                   PCB + all onboard electronics 3D STEP model
+Ohara-75.pretty/                my custom footprints
+fp-lib-table                    footprint library table
+JOURNAL.md                      my Half Life devlog (the origin of this readme voice)
+BOM.csv                         bill of materials ($67.94 Hack Club grant + $0 self-funded parts)
+firmware/frimware.py            the simple ~100 line beginner firmware
+firmware/archive/               the full production firmware
+3d/Ohara-75-Base-Tray.stl       base tray with the USB-C U-hole (STL)
+3d/Ohara-75-Base-Tray.step      base tray with the USB-C U-hole (STEP)
+3d/Ohara-75-Lid.stl             front lid / bezel (STL)
+3d/Ohara-75-Lid.step            front lid / bezel (STEP)
+3d/Ohara-75-Assembly.step       full 3D assembly STEP (enclosure + PCB + electronics)
+images/                         renders used in this readme
 ```
 
 ---

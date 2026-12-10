@@ -1,9 +1,11 @@
 # Ohara-75 3D printed case
 
-Two parts:
+CAD files (both `.step` and `.stl`, plus full assembly and Onshape source):
 
-- `Ohara-75-Base-Tray.stl` — back/base tray. **This is the modified one.** The USB-C cable pass-through is already cut.
-- `Ohara-75-Lid.stl` — front lid/bezel.
+- `Ohara-75-Base-Tray.step` / `Ohara-75-Base-Tray.stl` — back/base tray with the USB-C cable pass-through cut.
+- `Ohara-75-Lid.step` / `Ohara-75-Lid.stl` — front lid/bezel.
+- `Ohara-75-Assembly.step` — full assembly STEP including the enclosure, PCB, and electronics.
+- [Onshape CAD Document](https://cad.onshape.com/documents/ea0aa5899e68c988299c6c01/w/444ee3a1f6598db6ea51fffb/e/8477d663f29412e1f5501389)
 
 ## USB-C pass-through
 
