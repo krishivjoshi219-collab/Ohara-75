@@ -103,7 +103,7 @@ pcb/fp-lib-table                Project footprint library table
 3d/Ohara-75-Assembly.step       Full 3D assembly STEP (enclosure + PCB + electronics)
 gerbers/                        Fabrication Gerber files + Ohara-75.zip
 JOURNAL.md                      Build log / devlog
-BOM.csv                         Bill of materials ($67.94 grant total + $0 self-funded parts)
+BOM.csv                         Bill of materials ($68.00 grant total + $0 self-funded parts)
 firmware/frimware.py            Simple ~100-line MicroPython reader firmware
 firmware/archive/               Full production firmware (menus, bookmarks, sleep)
 images/                         PCB renders and 3D assembly screenshots
