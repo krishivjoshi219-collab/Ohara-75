@@ -13,12 +13,12 @@ TYPE-C-31-M-40 HRO 16-Pin USB-C SMD Receptacle (J3),1,Robu.in,$0.47,$0.47,https:
 MSK12C02 SPDT SMD Slide Switch (Power switch SW10),1,Robu.in,$0.08,$0.08,https://robu.in/product/msk12c02-shou-han-horizontal-attachment-50ma-single-pole-double-throw-spdt-12v-10000-times-smd-slide-switches-rohs/
 3x6x2.5mm SMD Tactile Switch (SW3 Reset + SW4 Boot) 20pcs,1,Robu.in,$0.03,$0.03,https://robu.in/product/362-5mm-tactile-push-button-switch-20pcs/
 10k Ohm 0805 SMD Resistor (R1 R3 R4 R5 pullups - self-funded / on hand) x4,4,Robu.in (Self-funded),$0.00,$0.00,https://robu.in/product/ac0805fr-7w10kl-yageo-250mw-thick-film-resistors-%c2%b1100ppm-%e2%84%83-%c2%b11-10k%cf%89-0805-chip-resistor-surface-mount-rohs/
-5.1k Ohm 0805 SMD Resistor (R6 R7 CC pulldown) x2,2,Robu.in,$0.01,$0.02,https://robu.in/product/rc0805fr-075k1l-yageo-res-thick-film-0805-5-1k-ohm-1-0-125w1-8w-%c2%b1100ppm-c-pad-smd-t-r/
+5.1k Ohm 0805 SMD Resistor Set (R6 R7 CC pulldown x2),1,Robu.in,$0.01,$0.01,https://robu.in/product/rc0805fr-075k1l-yageo-res-thick-film-0805-5-1k-ohm-1-0-125w1-8w-%c2%b1100ppm-c-pad-smd-t-r/
 1.2k Ohm 0805 SMD Resistor (R8 TP4056 PROG charger current),1,Robu.in,$0.01,$0.01,https://robu.in/product/ac0805fr-071k2l-yageo-res-thick-film-0805-1-2k-ohm-1-0-125w1-8w-%c2%b1100ppm-c-pad-smd-t-r-automotive-aec-q200/
 1 Ohm 0805 SMD Resistor RK73H2ATTD1R00F (R2 EPD boost current sense),1,Robu.in,$0.01,$0.01,https://robu.in/product/rk73h2attd1r00f-koa-smd-chip-resistor1-ohm%c2%b1-1250-mw0805-2012-metricthick-filmprecision/
 1k Ohm 0805 SMD Resistor Pack of 10 (R9 R10 LED current limiters),1,Robu.in,$0.05,$0.05,https://robu.in/product/1k-ohm-1-4w-0805-surface-mount-chip-resistor-pack-of-10/
 1uF 50V 0805 SMD MLCC Capacitor Pack of 10 (C1 C5 C10),1,Robu.in,$0.01,$0.01,https://robu.in/product/1uf-1000nf-50v-capacitor-0805-smd-package-pack-of-10/
-4.7uF 50V 0805 SMD MLCC Capacitor Pack of 5 x2 packs (C2 C3 C4 C6 C7 C8),2,Robu.in,$0.04,$0.08,https://robu.in/product/4-7uf-4700nf-50v-capacitor-0805-smd-package-pack-of-5/
+4.7uF 50V 0805 SMD MLCC Capacitor 2x Pack of 5 (C2 C3 C4 C6 C7 C8),1,Robu.in,$0.07,$0.07,https://robu.in/product/4-7uf-4700nf-50v-capacitor-0805-smd-package-pack-of-5/
 10uF 25V 0805 SMD MLCC Capacitor Yageo CC0805KKX5R8BB106 (C9 C11 C12) x3,3,Robu.in,$0.08,$0.24,https://robu.in/product/cc0805kkx5r8bb106-yageo-cap-smd-mlcc-10-%c2%b5f-25-v-0805-2012-metric10-x5r-cc-series/
 0805 LED Red SMD (D3 Charging indicator),1,Robu.in,$0.01,$0.01,https://robu.in/product/0805-surface-mount-led-red-50-pcs/
 0805 LED Green SMD (D2 Done indicator),1,Robu.in,$0.01,$0.01,https://robu.in/product/0805-surface-mount-led-green-50-pcs/
@@ -34,4 +34,4 @@ EasyMech M2.5x8mm Hex CSK Screw Set 10pcs (Case Assembly),1,Robu.in,$0.83,$0.83,
 Robu.in Domestic Shipping,1,Robu.in,$0.52,$0.52,https://robu.in/
 Custom Ohara-75 2-Layer PCB Fabrication (5 pcs),1,JLCPCB,$9.00,$9.00,https://www.jlcpcb.com/
 Print Legion 3D Enclosure (Base Tray + Lid),1,Hack Club Print Legion,$9.00,$9.00,https://hackclub.slack.com/archives/C083P4FJM46/p1796548043245479
-Estimated total shipping,1,,,$0.00,
+Total,,,,$68.00,
