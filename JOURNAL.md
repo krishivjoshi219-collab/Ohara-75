@@ -245,6 +245,7 @@ and I JUST STARTERED !!!!!!!!!!!!!!!!!! so i used ai as the guide for the frimwa
 AND YEAH SRY FOR MY SPELLING AS I SAID IN THE REAMDME TOO AND HELL WHY I AM I TYPING IN THE CPAS THE WHOLE TIME !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! !!!!!!!!!!!!!!!!!
 thx for reading 
 all the proff for the 3d modeling and the silkscreen is in the onshape link and the that uh  my repo files thx for reading
+and spent some time for BOM like finding that raw e-paper is mess !!!!!!!!!! but still it was expensive !!! :sob: i wish i had gotten it for less then $30 :sob:
 and uh BOM is what is taking real time finding for the BOM is a trash
 
 ### 2026-12-10: yoooooooooooo
